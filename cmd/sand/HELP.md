@@ -2,7 +2,7 @@
 
 Manage lightweight linux container sandboxes on MacOS.
 
-Requires apple container CLI: https://github.com/apple/container/releases/tag/1.7.1
+Requires apple container CLI: https://github.com/apple/container/releases/tag/1.8.0
 
 ## Global Flags
 
